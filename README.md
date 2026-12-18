@@ -194,7 +194,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Steve%20Maraboli&quote=You%20were%20put%20on%20this%20earth%20to%20achieve%20your%20greatest%20self%2C%20to%20live%20out%20your%20purpose%2C%20and%20to%20do%20it%20courageously.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Amelia%20Earhart&quote=The%20greatest%20work%20that%20kindness%20does%20to%20others%20is%20that%20it%20makes%20them%20kind%20themselves.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
